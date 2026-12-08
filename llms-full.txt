@@ -4,7 +4,7 @@
 
 > This is /llms-full.txt — concatenated body content of every page listed in /llms.txt, packaged as a single markdown file so an AI can ingest the whole site in one fetch without crawling individual pages.
 
-> Generated automatically by build_llms_full.py on 2026-12-07T13:21:17+00:00.
+> Generated automatically by build_llms_full.py on 2026-12-08T14:23:14+00:00.
 
 > Source map: https://connorjames12.github.io/imaginetheatre/llms.txt
 
@@ -1314,11 +1314,11 @@ Our parent company is Trafalgar Entertainment, a fast-growing live entertainment
 
 ## Source: /behind-the-scenes
 
-[![KILMARNOCK'S BEAUTY AND THE BEASTIE BRINGS FAIRYTALE MAGIC TO THE GALLEON!]()](/behind-the-scenes/kilmarnocks-beauty-and-the-beastie-brings-fairytale-magic-to-the-galleon)
+[![Why No Two Pantomime Performances Are Ever Quite the Same]()](/behind-the-scenes/why-no-two-pantomime-performances-are-the-same)
 
-Imagine Theatre's Beauty and the Beastie brings fairytale magic, comedy and festive fun to Kilmarnock. Book tickets at the Galleon Auditorium until 27 December 2026.
+Why does the same pantomime feel different every night? Discover how audiences, performers, comedy, local traditions and spontaneous moments combine to make every live pantomime performance unique.
 
-[Read More](/behind-the-scenes/kilmarnocks-beauty-and-the-beastie-brings-fairytale-magic-to-the-galleon)
+[Read More](/behind-the-scenes/why-no-two-pantomime-performances-are-the-same)
 
 ---
 
@@ -1473,6 +1473,20 @@ _Fetch failed: 404 Client Error: Not Found for url: https://www.imaginetheatre.c
 
 ## Latest Blogs
 
+[![Why No Two Pantomime Performances Are Ever Quite the Same]()](/behind-the-scenes/why-no-two-pantomime-performances-are-the-same)
+
+December 8, 2026
+
+[Why No Two Pantomime Performances Are Ever Quite the Same](/behind-the-scenes/why-no-two-pantomime-performances-are-the-same)
+
+December 8, 2026
+
+Why does the same pantomime feel different every night? Discover how audiences, performers, comedy, local traditions and spontaneous moments combine to make every live pantomime performance unique.
+
+[Read more →](/behind-the-scenes/why-no-two-pantomime-performances-are-the-same)
+
+December 8, 2026
+
 [![KILMARNOCK'S BEAUTY AND THE BEASTIE BRINGS FAIRYTALE MAGIC TO THE GALLEON!]()](/behind-the-scenes/kilmarnocks-beauty-and-the-beastie-brings-fairytale-magic-to-the-galleon)
 
 December 3, 2026
@@ -1529,20 +1543,6 @@ Who actually makes a pantomime? Meet the performers, creatives, freelancers, tec
 
 November 16, 2026
 
-[![What We’ve Learned from the Just Imagine Podcast]()](/behind-the-scenes/what-we-have-learned-from-the-just-imagine-podcast)
-
-November 16, 2026
-
-[What We’ve Learned from the Just Imagine Podcast](/behind-the-scenes/what-we-have-learned-from-the-just-imagine-podcast)
-
-November 16, 2026
-
-Go behind the curtain with the Just Imagine Podcast and discover what more than 100 conversations with performers, creatives and theatre professionals have taught us about the people, skills, traditions and stories behind British pantomime.
-
-[Read more →](/behind-the-scenes/what-we-have-learned-from-the-just-imagine-podcast)
-
-November 16, 2026
-
 [**See all blogs >**](/behind-the-scenes)
 
 ## Press Office
@@ -1562,7 +1562,7 @@ _Fetch failed: 404 Client Error: Not Found for url: https://www.imaginetheatre.c
 
 # Generation metadata
 
-- Generated: 2026-12-07T13:21:24+00:00
+- Generated: 2026-12-08T14:23:18+00:00
 - Source map: https://connorjames12.github.io/imaginetheatre/llms.txt
 - Pages requested: 20
 - Successful fetches: 10
