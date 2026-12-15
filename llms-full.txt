@@ -4,7 +4,7 @@
 
 > This is /llms-full.txt — concatenated body content of every page listed in /llms.txt, packaged as a single markdown file so an AI can ingest the whole site in one fetch without crawling individual pages.
 
-> Generated automatically by build_llms_full.py on 2026-12-14T19:11:17+00:00.
+> Generated automatically by build_llms_full.py on 2026-12-15T23:02:23+00:00.
 
 > Source map: https://connorjames12.github.io/imaginetheatre/llms.txt
 
@@ -1314,11 +1314,11 @@ Our parent company is Trafalgar Entertainment, a fast-growing live entertainment
 
 ## Source: /behind-the-scenes
 
-[![Panto Day 2026: Celebrating the Music of British Pantomime]()](/behind-the-scenes/panto-day-2026-year-of-music)
+[![Cinderella wins over Inverness audiences with Highland humour and festive magic]()](/behind-the-scenes/cinderella-wins-over-inverness-audiences-with-highland-humour-and-festive-magic)
 
-For Panto Day 2026 and the Year of Music, we're celebrating the songs, musicians, musical directors, performers and audiences that create the unmistakable sound of British pantomime.
+Discover the review of Imagine Theatre's Cinderella at Eden Court, Inverness, starring Steven Wren and Ross Allan. Enjoy a magical family pantomime this Christmas!
 
-[Read More](/behind-the-scenes/panto-day-2026-year-of-music)
+[Read More](/behind-the-scenes/cinderella-wins-over-inverness-audiences-with-highland-humour-and-festive-magic)
 
 ---
 
@@ -1473,6 +1473,90 @@ _Fetch failed: 404 Client Error: Not Found for url: https://www.imaginetheatre.c
 
 ## Latest Blogs
 
+[![Cinderella wins over Inverness audiences with Highland humour and festive magic]()](/behind-the-scenes/cinderella-wins-over-inverness-audiences-with-highland-humour-and-festive-magic)
+
+December 15, 2026
+
+[Cinderella wins over Inverness audiences with Highland humour and festive magic](/behind-the-scenes/cinderella-wins-over-inverness-audiences-with-highland-humour-and-festive-magic)
+
+December 15, 2026
+
+Discover the review of Imagine Theatre's Cinderella at Eden Court, Inverness, starring Steven Wren and Ross Allan. Enjoy a magical family pantomime this Christmas!
+
+[Read more →](/behind-the-scenes/cinderella-wins-over-inverness-audiences-with-highland-humour-and-festive-magic)
+
+December 15, 2026
+
+[![Halifax's Aladdin brings festive fun, laughter and magic to the Victoria Theatre]()](/behind-the-scenes/halifaxs-aladdin-brings-festive-fun-laughter-and-magic-to-the-victoria-theatre)
+
+December 15, 2026
+
+[Halifax's Aladdin brings festive fun, laughter and magic to the Victoria Theatre](/behind-the-scenes/halifaxs-aladdin-brings-festive-fun-laughter-and-magic-to-the-victoria-theatre)
+
+December 15, 2026
+
+It's a whole new world of festive fun at Halifax's Victoria Theatre, where Imagine Theatre's spectacular production of **Aladdin** is bringing audiences together for a Christmas pantomime packed with laughter, music and plenty of magical moments.
+
+[Read more →](/behind-the-scenes/halifaxs-aladdin-brings-festive-fun-laughter-and-magic-to-the-victoria-theatre)
+
+December 15, 2026
+
+[![Fee-fi-fo-fun! Fareham audiences go wild for Jack and the Beanstalk]()](/behind-the-scenes/fee-fi-fo-fun-fareham-audiences-go-wild-for-jack-and-the-beanstalk)
+
+December 15, 2026
+
+[Fee-fi-fo-fun! Fareham audiences go wild for Jack and the Beanstalk](/behind-the-scenes/fee-fi-fo-fun-fareham-audiences-go-wild-for-jack-and-the-beanstalk)
+
+December 15, 2026
+
+There's giant-sized fun at Fareham Live this Christmas, as Imagine Theatre's spectacular production of **Jack and the Beanstalk** receives a fantastic reception from audiences and critics, with a host of five-star reviews celebrating a pantomime packed with comedy, music and traditional festive magic.
+
+[Read more →](/behind-the-scenes/fee-fi-fo-fun-fareham-audiences-go-wild-for-jack-and-the-beanstalk)
+
+December 15, 2026
+
+[![Crewe audiences are spellbound by Sleeping Beauty as critics praise a magical panto]()](/behind-the-scenes/crewe-audiences-are-spellbound-by-sleeping-beauty-as-critics-praise-a-magical-panto)
+
+December 15, 2026
+
+[Crewe audiences are spellbound by Sleeping Beauty as critics praise a magical panto](/behind-the-scenes/crewe-audiences-are-spellbound-by-sleeping-beauty-as-critics-praise-a-magical-panto)
+
+December 15, 2026
+
+There's no sleeping on the success of this year's pantomime at Crewe's Lyceum Theatre, as Imagine Theatre's production of **Sleeping Beauty** is receiving a fantastic response from audiences and critics alike.
+
+[Read more →](/behind-the-scenes/crewe-audiences-are-spellbound-by-sleeping-beauty-as-critics-praise-a-magical-panto)
+
+December 15, 2026
+
+[![A tale as old as time, a pantomime full of magic – Beauty and the Beast wows Cardiff]()](/behind-the-scenes/a-tale-as-old-as-time-a-pantomime-full-of-magic-beauty-and-the-beast-wows-cardiff)
+
+December 15, 2026
+
+[A tale as old as time, a pantomime full of magic – Beauty and the Beast wows Cardiff](/behind-the-scenes/a-tale-as-old-as-time-a-pantomime-full-of-magic-beauty-and-the-beast-wows-cardiff)
+
+December 15, 2026
+
+The reviews are in, and audiences are being treated to a spectacular festive production as Imagine Theatre's Beauty and the Beast delights theatregoers at Cardiff's New Theatre this Christmas
+
+[Read more →](/behind-the-scenes/a-tale-as-old-as-time-a-pantomime-full-of-magic-beauty-and-the-beast-wows-cardiff)
+
+December 15, 2026
+
+[![Five-star magic at Bromley's Churchill Theatre as Sleeping Beauty delights audiences]()](/behind-the-scenes/five-star-magic-at-bromleys-churchill-theatre-as-sleeping-beauty-delights-audiences)
+
+December 15, 2026
+
+[Five-star magic at Bromley's Churchill Theatre as Sleeping Beauty delights audiences](/behind-the-scenes/five-star-magic-at-bromleys-churchill-theatre-as-sleeping-beauty-delights-audiences)
+
+December 15, 2026
+
+The reviews are in, and it's clear that audiences are in for a magical festive treat at Bromley's Churchill Theatre, where Imagine Theatre's spectacular production of **Sleeping Beauty** is now enchanting audiences.
+
+[Read more →](/behind-the-scenes/five-star-magic-at-bromleys-churchill-theatre-as-sleeping-beauty-delights-audiences)
+
+December 15, 2026
+
 [![Panto Day 2026: Celebrating the Music of British Pantomime]()](/behind-the-scenes/panto-day-2026-year-of-music)
 
 December 11, 2026
@@ -1501,48 +1585,6 @@ Why does the same pantomime feel different every night? Discover how audiences, 
 
 December 8, 2026
 
-[![KILMARNOCK'S BEAUTY AND THE BEASTIE BRINGS FAIRYTALE MAGIC TO THE GALLEON!]()](/behind-the-scenes/kilmarnocks-beauty-and-the-beastie-brings-fairytale-magic-to-the-galleon)
-
-December 3, 2026
-
-[KILMARNOCK'S BEAUTY AND THE BEASTIE BRINGS FAIRYTALE MAGIC TO THE GALLEON!](/behind-the-scenes/kilmarnocks-beauty-and-the-beastie-brings-fairytale-magic-to-the-galleon)
-
-December 3, 2026
-
-Imagine Theatre's Beauty and the Beastie brings fairytale magic, comedy and festive fun to Kilmarnock. Book tickets at the Galleon Auditorium until 27 December 2026.
-
-[Read more →](/behind-the-scenes/kilmarnocks-beauty-and-the-beastie-brings-fairytale-magic-to-the-galleon)
-
-December 3, 2026
-
-[![GLASGOW'S PAVILION PANTOMIME OPENS TO RAVE REVIEWS!]()](/behind-the-scenes/glasgows-pavilion-pantomime-opens-to-rave-reviews)
-
-December 3, 2026
-
-[GLASGOW'S PAVILION PANTOMIME OPENS TO RAVE REVIEWS!](/behind-the-scenes/glasgows-pavilion-pantomime-opens-to-rave-reviews)
-
-December 3, 2026
-
-Glasgow's Pavilion Theatre pantomime, Goldilocks and the Three Bonnie Bears, opens to fantastic reviews. Book your tickets with Imagine Theatre until 10 January 2027.
-
-[Read more →](/behind-the-scenes/glasgows-pavilion-pantomime-opens-to-rave-reviews)
-
-December 3, 2026
-
-[![What Really Happens on a Pantomime Show Day?]()](/behind-the-scenes/what-happens-on-a-pantomime-show-day)
-
-December 3, 2026
-
-[What Really Happens on a Pantomime Show Day?](/behind-the-scenes/what-happens-on-a-pantomime-show-day)
-
-December 3, 2026
-
-What happens in a theatre before the pantomime curtain rises? Go behind the scenes of a professional show day and meet the performers, stage managers, technicians, wardrobe teams and venue colleagues who bring the magic to life.
-
-[Read more →](/behind-the-scenes/what-happens-on-a-pantomime-show-day)
-
-December 3, 2026
-
 [**See all blogs >**](/behind-the-scenes)
 
 ## Press Office
@@ -1562,7 +1604,7 @@ _Fetch failed: 404 Client Error: Not Found for url: https://www.imaginetheatre.c
 
 # Generation metadata
 
-- Generated: 2026-12-14T19:11:23+00:00
+- Generated: 2026-12-15T23:02:29+00:00
 - Source map: https://connorjames12.github.io/imaginetheatre/llms.txt
 - Pages requested: 20
 - Successful fetches: 10
