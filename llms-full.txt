@@ -4,7 +4,7 @@
 
 > This is /llms-full.txt — concatenated body content of every page listed in /llms.txt, packaged as a single markdown file so an AI can ingest the whole site in one fetch without crawling individual pages.
 
-> Generated automatically by build_llms_full.py on 2026-12-15T23:02:23+00:00.
+> Generated automatically by build_llms_full.py on 2026-12-16T14:21:11+00:00.
 
 > Source map: https://connorjames12.github.io/imaginetheatre/llms.txt
 
@@ -1314,11 +1314,43 @@ Our parent company is Trafalgar Entertainment, a fast-growing live entertainment
 
 ## Source: /behind-the-scenes
 
-[![Cinderella wins over Inverness audiences with Highland humour and festive magic]()](/behind-the-scenes/cinderella-wins-over-inverness-audiences-with-highland-humour-and-festive-magic)
+There’s more to pantomime than meets the eye! From spectacular sets and larger-than-life props to dazzling costumes and the people who bring it all together, an extraordinary amount of work goes on behind the scenes before the curtain rises.
 
-Discover the review of Imagine Theatre's Cinderella at Eden Court, Inverness, starring Steven Wren and Ross Allan. Enjoy a magical family pantomime this Christmas!
+Recently, we welcomed the team from [**tem**](https://www.tem.energy/) to Imagine Theatre's production headquarters in Coventry for a special behind-the-scenes visit, giving them a glimpse into the world of pantomime and what it takes to deliver productions across the UK each Christmas.
 
-[Read More](/behind-the-scenes/cinderella-wins-over-inverness-audiences-with-highland-humour-and-festive-magic)
+And, as you might expect, there was plenty of magic, a little bit of mischief and certainly no shortage of glitter!
+
+## A glimpse behind the curtain
+
+Our production warehouse is where the magic really starts to take shape. It's home to an incredible collection of scenery, props, costumes and special effects, all carefully prepared, refurbished and transported to theatres across the country ahead of the festive season.
+
+The tem team got to explore the warehouse, take in some of the fantastic creations and meet Imagine Theatre's founders, Sarah and Steve Boden, to find out more about the business, its history and the extraordinary operation behind producing professional pantomime at scale.
+
+With 21 pantomimes being produced and co-produced for the 2026 Christmas season, there's certainly plenty happening behind the scenes!
+
+## Keeping the magic alive
+
+Pantomime is one of Britain's best-loved Christmas traditions, bringing families and communities together to share the excitement of live theatre.
+
+But delivering that magic requires a huge amount of planning, teamwork and investment. From the creative teams and performers to the technicians, production staff and venue partners, it takes hundreds of people working together to bring each show to life.
+
+And, just like any business, managing operational costs is an important part of making it all happen.
+
+That's where our partnership with tem comes in.
+
+This Christmas, tem is supporting Trafalgar Entertainment through an initiative sponsoring a week of energy across participating pantomime venues, helping support the delivery of festive entertainment for audiences around the UK.
+
+It's a fantastic example of how businesses can work together to support the arts and the communities that theatres serve.
+
+## Watch the video!
+
+We loved welcoming the tem team into our world and giving them a taste of what goes on behind the scenes at Imagine Theatre.
+
+Their visit has been captured in a brilliant video, which offers a fun insight into the people, places and preparations that make pantomime possible.
+
+A huge thank you to everyone at tem for visiting us and for being part of this year's festive story. Now, it's time for the real magic to happen on stage!
+
+**Because behind every great pantomime is an awful lot of hard work, a little bit of sparkle and a whole lot of imagination.**
 
 ---
 
@@ -1473,6 +1505,18 @@ _Fetch failed: 404 Client Error: Not Found for url: https://www.imaginetheatre.c
 
 ## Latest Blogs
 
+[![Behind the Scenes with tem: Discovering the Magic of Pantomime at Imagine Theatre]()](/behind-the-scenes/behind-the-scenes-with-tem-discovering-the-magic-of-pantomime-at-imagine-theatre)
+
+December 16, 2026
+
+[Behind the Scenes with tem: Discovering the Magic of Pantomime at Imagine Theatre](/behind-the-scenes/behind-the-scenes-with-tem-discovering-the-magic-of-pantomime-at-imagine-theatre)
+
+December 16, 2026
+
+[Read more →](/behind-the-scenes/behind-the-scenes-with-tem-discovering-the-magic-of-pantomime-at-imagine-theatre)
+
+December 16, 2026
+
 [![Cinderella wins over Inverness audiences with Highland humour and festive magic]()](/behind-the-scenes/cinderella-wins-over-inverness-audiences-with-highland-humour-and-festive-magic)
 
 December 15, 2026
@@ -1571,20 +1615,6 @@ For Panto Day 2026 and the Year of Music, we're celebrating the songs, musicians
 
 December 11, 2026
 
-[![Why No Two Pantomime Performances Are Ever Quite the Same]()](/behind-the-scenes/why-no-two-pantomime-performances-are-the-same)
-
-December 8, 2026
-
-[Why No Two Pantomime Performances Are Ever Quite the Same](/behind-the-scenes/why-no-two-pantomime-performances-are-the-same)
-
-December 8, 2026
-
-Why does the same pantomime feel different every night? Discover how audiences, performers, comedy, local traditions and spontaneous moments combine to make every live pantomime performance unique.
-
-[Read more →](/behind-the-scenes/why-no-two-pantomime-performances-are-the-same)
-
-December 8, 2026
-
 [**See all blogs >**](/behind-the-scenes)
 
 ## Press Office
@@ -1604,7 +1634,7 @@ _Fetch failed: 404 Client Error: Not Found for url: https://www.imaginetheatre.c
 
 # Generation metadata
 
-- Generated: 2026-12-15T23:02:29+00:00
+- Generated: 2026-12-16T14:21:18+00:00
 - Source map: https://connorjames12.github.io/imaginetheatre/llms.txt
 - Pages requested: 20
 - Successful fetches: 10
