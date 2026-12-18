@@ -4,7 +4,7 @@
 
 > This is /llms-full.txt — concatenated body content of every page listed in /llms.txt, packaged as a single markdown file so an AI can ingest the whole site in one fetch without crawling individual pages.
 
-> Generated automatically by build_llms_full.py on 2026-12-17T09:47:14+00:00.
+> Generated automatically by build_llms_full.py on 2026-12-18T09:33:59+00:00.
 
 > Source map: https://connorjames12.github.io/imaginetheatre/llms.txt
 
@@ -1314,43 +1314,11 @@ Our parent company is Trafalgar Entertainment, a fast-growing live entertainment
 
 ## Source: /behind-the-scenes
 
-There’s more to pantomime than meets the eye! From spectacular sets and larger-than-life props to dazzling costumes and the people who bring it all together, an extraordinary amount of work goes on behind the scenes before the curtain rises.
+[![The Orchard is back! Cinderella brings festive magic to Dartford's newly reopened theatre]()](/behind-the-scenes/the-orchard-is-back-cinderella-brings-festive-magic-to-dartfords-newly-reopened-theatre)
 
-Recently, we welcomed the team from [**tem**](https://www.tem.energy/) to Imagine Theatre's production headquarters in Coventry for a special behind-the-scenes visit, giving them a glimpse into the world of pantomime and what it takes to deliver productions across the UK each Christmas.
+The wait is over! After an extensive refurbishment, the doors of Dartford's much-loved Orchard Theatre have reopened, welcoming audiences back to their traditional theatrical home with Imagine Theatre's spectacular production of **Cinderella**.
 
-And, as you might expect, there was plenty of magic, a little bit of mischief and certainly no shortage of glitter!
-
-## A glimpse behind the curtain
-
-Our production warehouse is where the magic really starts to take shape. It's home to an incredible collection of scenery, props, costumes and special effects, all carefully prepared, refurbished and transported to theatres across the country ahead of the festive season.
-
-The tem team got to explore the warehouse, take in some of the fantastic creations and meet Imagine Theatre's founders, Sarah and Steve Boden, to find out more about the business, its history and the extraordinary operation behind producing professional pantomime at scale.
-
-With 21 pantomimes being produced and co-produced for the 2026 Christmas season, there's certainly plenty happening behind the scenes!
-
-## Keeping the magic alive
-
-Pantomime is one of Britain's best-loved Christmas traditions, bringing families and communities together to share the excitement of live theatre.
-
-But delivering that magic requires a huge amount of planning, teamwork and investment. From the creative teams and performers to the technicians, production staff and venue partners, it takes hundreds of people working together to bring each show to life.
-
-And, just like any business, managing operational costs is an important part of making it all happen.
-
-That's where our partnership with tem comes in.
-
-This Christmas, tem is supporting Trafalgar Entertainment through an initiative sponsoring a week of energy across participating pantomime venues, helping support the delivery of festive entertainment for audiences around the UK.
-
-It's a fantastic example of how businesses can work together to support the arts and the communities that theatres serve.
-
-## Watch the video!
-
-We loved welcoming the tem team into our world and giving them a taste of what goes on behind the scenes at Imagine Theatre.
-
-Their visit has been captured in a brilliant video, which offers a fun insight into the people, places and preparations that make pantomime possible.
-
-A huge thank you to everyone at tem for visiting us and for being part of this year's festive story. Now, it's time for the real magic to happen on stage!
-
-**Because behind every great pantomime is an awful lot of hard work, a little bit of sparkle and a whole lot of imagination.**
+[Read More](/behind-the-scenes/the-orchard-is-back-cinderella-brings-festive-magic-to-dartfords-newly-reopened-theatre)
 
 ---
 
@@ -1505,6 +1473,104 @@ _Fetch failed: 404 Client Error: Not Found for url: https://www.imaginetheatre.c
 
 ## Latest Blogs
 
+[![The Orchard is back! Cinderella brings festive magic to Dartford's newly reopened theatre]()](/behind-the-scenes/the-orchard-is-back-cinderella-brings-festive-magic-to-dartfords-newly-reopened-theatre)
+
+December 17, 2026
+
+[The Orchard is back! Cinderella brings festive magic to Dartford's newly reopened theatre](/behind-the-scenes/the-orchard-is-back-cinderella-brings-festive-magic-to-dartfords-newly-reopened-theatre)
+
+December 17, 2026
+
+The wait is over! After an extensive refurbishment, the doors of Dartford's much-loved Orchard Theatre have reopened, welcoming audiences back to their traditional theatrical home with Imagine Theatre's spectacular production of **Cinderella**.
+
+[Read more →](/behind-the-scenes/the-orchard-is-back-cinderella-brings-festive-magic-to-dartfords-newly-reopened-theatre)
+
+December 17, 2026
+
+[![A giant celebration as Jack and the Beanstalk delights Swindon audiences]()](/behind-the-scenes/a-giant-celebration-as-jack-and-the-beanstalk-delights-swindon-audiences)
+
+December 17, 2026
+
+[A giant celebration as Jack and the Beanstalk delights Swindon audiences](/behind-the-scenes/a-giant-celebration-as-jack-and-the-beanstalk-delights-swindon-audiences)
+
+December 17, 2026
+
+There's giant-sized festive fun at Swindon's Wyvern Theatre, where Imagine Theatre's spectacular production of **Jack and the Beanstalk** is entertaining audiences with traditional pantomime comedy, fantastic musical numbers and plenty of theatrical magic.
+
+[Read more →](/behind-the-scenes/a-giant-celebration-as-jack-and-the-beanstalk-delights-swindon-audiences)
+
+December 17, 2026
+
+[![Swansea's Snow White delivers a festive spectacle packed with local sparkle]()](/behind-the-scenes/swanseas-snow-white-delivers-a-festive-spectacle-packed-with-local-sparkle)
+
+December 17, 2026
+
+[Swansea's Snow White delivers a festive spectacle packed with local sparkle](/behind-the-scenes/swanseas-snow-white-delivers-a-festive-spectacle-packed-with-local-sparkle)
+
+December 17, 2026
+
+It's a Christmas cracker at Swansea Grand Theatre, where Imagine Theatre's spectacular production of **Snow White** is receiving a fantastic response from audiences and critics, with praise for its star-studded cast, spectacular staging and wonderfully mischievous comedy.
+
+[Read more →](/behind-the-scenes/swanseas-snow-white-delivers-a-festive-spectacle-packed-with-local-sparkle)
+
+December 17, 2026
+
+[![Justin Fletcher and Paul Morse bring pantomime magic back to Reading]()](/behind-the-scenes/justin-fletcher-and-paul-morse-bring-pantomime-magic-back-to-reading)
+
+December 17, 2026
+
+[Justin Fletcher and Paul Morse bring pantomime magic back to Reading](/behind-the-scenes/justin-fletcher-and-paul-morse-bring-pantomime-magic-back-to-reading)
+
+December 17, 2026
+
+Reading audiences are being treated to a magical festive adventure as Imagine Theatre's spectacular production of **Aladdin** takes to the stage at The Hexagon, bringing together two of the town's best-loved pantomime favourites for another Christmas filled with laughter, music and magic.
+
+[Read more →](/behind-the-scenes/justin-fletcher-and-paul-morse-bring-pantomime-magic-back-to-reading)
+
+December 17, 2026
+
+[![Z6A_9053.jpg]()](/behind-the-scenes/traditional-pantomime-magic-wins-over-llandudno-audiences-at-venue-cymru)
+
+December 17, 2026
+
+[Traditional pantomime magic wins over Llandudno audiences at Venue Cymru](/behind-the-scenes/traditional-pantomime-magic-wins-over-llandudno-audiences-at-venue-cymru)
+
+December 17, 2026
+
+There's plenty of festive magic at Llandudno's Venue Cymru, where Imagine Theatre's spectacular production of **Sleeping Beauty** is entertaining audiences with a wonderful combination of traditional pantomime comedy, spectacular performances and plenty of magical moments.
+
+[Read more →](/behind-the-scenes/traditional-pantomime-magic-wins-over-llandudno-audiences-at-venue-cymru)
+
+December 17, 2026
+
+[![A beastly good time at De Montfort Hall this Christmas]()](/behind-the-scenes/a-beastly-good-time-at-de-montfort-hall-this-christmas)
+
+December 17, 2026
+
+[A beastly good time at De Montfort Hall this Christmas](/behind-the-scenes/a-beastly-good-time-at-de-montfort-hall-this-christmas)
+
+December 17, 2026
+
+It's a tale as old as time with a wonderfully traditional pantomime twist, as Imagine Theatre's **Beauty and the Beast** brings festive fun, music and laughter to De Montfort Hall in Leicester.
+
+[Read more →](/behind-the-scenes/a-beastly-good-time-at-de-montfort-hall-this-christmas)
+
+December 17, 2026
+
+[![Comedy, dancing and Christmas magic make Cinderella a Leamington hit]()](/behind-the-scenes/comedy-dancing-and-christmas-magic-make-cinderella-a-leamington-hit)
+
+December 17, 2026
+
+[Comedy, dancing and Christmas magic make Cinderella a Leamington hit](/behind-the-scenes/comedy-dancing-and-christmas-magic-make-cinderella-a-leamington-hit)
+
+December 17, 2026
+
+There's been plenty to cheer about at Leamington Spa's Royal Spa Centre, where Imagine Theatre's production of **Cinderella** is receiving a fantastic response from audiences and critics, with praise for its brilliant performances, spectacular dancing and laugh-out-loud comedy.
+
+[Read more →](/behind-the-scenes/comedy-dancing-and-christmas-magic-make-cinderella-a-leamington-hit)
+
+December 17, 2026
+
 [![Behind the Scenes with tem: Discovering the Magic of Pantomime at Imagine Theatre]()](/behind-the-scenes/behind-the-scenes-with-tem-discovering-the-magic-of-pantomime-at-imagine-theatre)
 
 December 16, 2026
@@ -1531,90 +1597,6 @@ Discover the review of Imagine Theatre's Cinderella at Eden Court, Inverness, st
 
 December 15, 2026
 
-[![Halifax's Aladdin brings festive fun, laughter and magic to the Victoria Theatre]()](/behind-the-scenes/halifaxs-aladdin-brings-festive-fun-laughter-and-magic-to-the-victoria-theatre)
-
-December 15, 2026
-
-[Halifax's Aladdin brings festive fun, laughter and magic to the Victoria Theatre](/behind-the-scenes/halifaxs-aladdin-brings-festive-fun-laughter-and-magic-to-the-victoria-theatre)
-
-December 15, 2026
-
-It's a whole new world of festive fun at Halifax's Victoria Theatre, where Imagine Theatre's spectacular production of **Aladdin** is bringing audiences together for a Christmas pantomime packed with laughter, music and plenty of magical moments.
-
-[Read more →](/behind-the-scenes/halifaxs-aladdin-brings-festive-fun-laughter-and-magic-to-the-victoria-theatre)
-
-December 15, 2026
-
-[![Fee-fi-fo-fun! Fareham audiences go wild for Jack and the Beanstalk]()](/behind-the-scenes/fee-fi-fo-fun-fareham-audiences-go-wild-for-jack-and-the-beanstalk)
-
-December 15, 2026
-
-[Fee-fi-fo-fun! Fareham audiences go wild for Jack and the Beanstalk](/behind-the-scenes/fee-fi-fo-fun-fareham-audiences-go-wild-for-jack-and-the-beanstalk)
-
-December 15, 2026
-
-There's giant-sized fun at Fareham Live this Christmas, as Imagine Theatre's spectacular production of **Jack and the Beanstalk** receives a fantastic reception from audiences and critics, with a host of five-star reviews celebrating a pantomime packed with comedy, music and traditional festive magic.
-
-[Read more →](/behind-the-scenes/fee-fi-fo-fun-fareham-audiences-go-wild-for-jack-and-the-beanstalk)
-
-December 15, 2026
-
-[![Crewe audiences are spellbound by Sleeping Beauty as critics praise a magical panto]()](/behind-the-scenes/crewe-audiences-are-spellbound-by-sleeping-beauty-as-critics-praise-a-magical-panto)
-
-December 15, 2026
-
-[Crewe audiences are spellbound by Sleeping Beauty as critics praise a magical panto](/behind-the-scenes/crewe-audiences-are-spellbound-by-sleeping-beauty-as-critics-praise-a-magical-panto)
-
-December 15, 2026
-
-There's no sleeping on the success of this year's pantomime at Crewe's Lyceum Theatre, as Imagine Theatre's production of **Sleeping Beauty** is receiving a fantastic response from audiences and critics alike.
-
-[Read more →](/behind-the-scenes/crewe-audiences-are-spellbound-by-sleeping-beauty-as-critics-praise-a-magical-panto)
-
-December 15, 2026
-
-[![A tale as old as time, a pantomime full of magic – Beauty and the Beast wows Cardiff]()](/behind-the-scenes/a-tale-as-old-as-time-a-pantomime-full-of-magic-beauty-and-the-beast-wows-cardiff)
-
-December 15, 2026
-
-[A tale as old as time, a pantomime full of magic – Beauty and the Beast wows Cardiff](/behind-the-scenes/a-tale-as-old-as-time-a-pantomime-full-of-magic-beauty-and-the-beast-wows-cardiff)
-
-December 15, 2026
-
-The reviews are in, and audiences are being treated to a spectacular festive production as Imagine Theatre's Beauty and the Beast delights theatregoers at Cardiff's New Theatre this Christmas
-
-[Read more →](/behind-the-scenes/a-tale-as-old-as-time-a-pantomime-full-of-magic-beauty-and-the-beast-wows-cardiff)
-
-December 15, 2026
-
-[![Five-star magic at Bromley's Churchill Theatre as Sleeping Beauty delights audiences]()](/behind-the-scenes/five-star-magic-at-bromleys-churchill-theatre-as-sleeping-beauty-delights-audiences)
-
-December 15, 2026
-
-[Five-star magic at Bromley's Churchill Theatre as Sleeping Beauty delights audiences](/behind-the-scenes/five-star-magic-at-bromleys-churchill-theatre-as-sleeping-beauty-delights-audiences)
-
-December 15, 2026
-
-The reviews are in, and it's clear that audiences are in for a magical festive treat at Bromley's Churchill Theatre, where Imagine Theatre's spectacular production of **Sleeping Beauty** is now enchanting audiences.
-
-[Read more →](/behind-the-scenes/five-star-magic-at-bromleys-churchill-theatre-as-sleeping-beauty-delights-audiences)
-
-December 15, 2026
-
-[![Panto Day 2026: Celebrating the Music of British Pantomime]()](/behind-the-scenes/panto-day-2026-year-of-music)
-
-December 11, 2026
-
-[Panto Day 2026: Celebrating the Music of British Pantomime](/behind-the-scenes/panto-day-2026-year-of-music)
-
-December 11, 2026
-
-For Panto Day 2026 and the Year of Music, we're celebrating the songs, musicians, musical directors, performers and audiences that create the unmistakable sound of British pantomime.
-
-[Read more →](/behind-the-scenes/panto-day-2026-year-of-music)
-
-December 11, 2026
-
 [**See all blogs >**](/behind-the-scenes)
 
 ## Press Office
@@ -1634,7 +1616,7 @@ _Fetch failed: 404 Client Error: Not Found for url: https://www.imaginetheatre.c
 
 # Generation metadata
 
-- Generated: 2026-12-17T09:47:18+00:00
+- Generated: 2026-12-18T09:34:05+00:00
 - Source map: https://connorjames12.github.io/imaginetheatre/llms.txt
 - Pages requested: 20
 - Successful fetches: 10
