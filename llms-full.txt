@@ -4,7 +4,7 @@
 
 > This is /llms-full.txt — concatenated body content of every page listed in /llms.txt, packaged as a single markdown file so an AI can ingest the whole site in one fetch without crawling individual pages.
 
-> Generated automatically by build_llms_full.py on 2026-12-28T11:27:39+00:00.
+> Generated automatically by build_llms_full.py on 2026-12-29T10:56:18+00:00.
 
 > Source map: https://connorjames12.github.io/imaginetheatre/llms.txt
 
@@ -587,25 +587,6 @@ Glasgow's much-loved Pavilion panto returns with Goldilocks and the Three Bonnie
 
 November 26, 2026 – January 10, 2027
 
-[![1080x1080_B&TB_Kilmarnock_V1.jpg]()
-
-Nov
-27](/pantomimes/2026-beauty-and-the-beastie-kilmarnock)
-
-November 27, 2026 – December 27, 2026
-
-[Beauty and the Beastie - Kilmarnock 2026](/pantomimes/2026-beauty-and-the-beastie-kilmarnock)
-
-November 27, 2026 – December 27, 2026
-
-The Killie panto returns with Beauty and the Beastie, a magical family Christmas show packed with laughs, toe-tapping songs, fairytale fun and festive sparkle.
-
-The Kilmarnock pantomime runs 27 November to 27 December 2026.
-
-[Read more →](/pantomimes/2026-beauty-and-the-beastie-kilmarnock)
-
-November 27, 2026 – December 27, 2026
-
 [![Cinderella Web 1080x1080.jpg]()
 
 Dec
@@ -795,21 +776,6 @@ The show runs 9 December 2026 to 3 January 2027
 [Read more →](/pantomimes/2026-jack-and-the-beanstalk-hertford)
 
 December 9, 2026 – January 3, 2027
-
-[![875.jpg]()
-
-Dec
-10](/pantomimes/2026-dick-whittington-carmarthen)
-
-December 10, 2026 – December 28, 2026
-
-[Dick Whittington - Carmarthen 2026](/pantomimes/2026-dick-whittington-carmarthen)
-
-December 10, 2026 – December 28, 2026
-
-[Read more →](/pantomimes/2026-dick-whittington-carmarthen)
-
-December 10, 2026 – December 28, 2026
 
 [![Aladdin - Halifax 2026]()
 
@@ -1331,11 +1297,11 @@ Our parent company is Trafalgar Entertainment, a fast-growing live entertainment
 
 ## Source: /behind-the-scenes
 
-[![The People Audiences Never See: Who Really Makes a Pantomime Happen?]()](/behind-the-scenes/the-people-behind-a-pantomime)
+[![What Happens to a Pantomime When Christmas Is Over?]()](/behind-the-scenes/what-happens-to-a-pantomime-after-the-final-curtain)
 
-Pantomime magic is created by far more people than audiences ever see. Meet the stage managers, wardrobe teams, technicians, musicians, crews and venue colleagues whose skills bring every performance to life.
+What happens when the pantomime curtain comes down for the final time? Discover how scenery, costumes and props are returned, repaired, refurbished and reused, while work on future productions is already underway.
 
-[Read More](/behind-the-scenes/the-people-behind-a-pantomime)
+[Read More](/behind-the-scenes/what-happens-to-a-pantomime-after-the-final-curtain)
 
 ---
 
@@ -1490,6 +1456,20 @@ _Fetch failed: 404 Client Error: Not Found for url: https://www.imaginetheatre.c
 
 ## Latest Blogs
 
+[![What Happens to a Pantomime When Christmas Is Over?]()](/behind-the-scenes/what-happens-to-a-pantomime-after-the-final-curtain)
+
+December 29, 2026
+
+[What Happens to a Pantomime When Christmas Is Over?](/behind-the-scenes/what-happens-to-a-pantomime-after-the-final-curtain)
+
+December 29, 2026
+
+What happens when the pantomime curtain comes down for the final time? Discover how scenery, costumes and props are returned, repaired, refurbished and reused, while work on future productions is already underway.
+
+[Read more →](/behind-the-scenes/what-happens-to-a-pantomime-after-the-final-curtain)
+
+December 29, 2026
+
 [![The People Audiences Never See: Who Really Makes a Pantomime Happen?]()](/behind-the-scenes/the-people-behind-a-pantomime)
 
 December 20, 2026
@@ -1602,18 +1582,6 @@ There's been plenty to cheer about at Leamington Spa's Royal Spa Centre, where I
 
 December 17, 2026
 
-[![Behind the Scenes with tem: Discovering the Magic of Pantomime at Imagine Theatre]()](/behind-the-scenes/behind-the-scenes-with-tem-discovering-the-magic-of-pantomime-at-imagine-theatre)
-
-December 16, 2026
-
-[Behind the Scenes with tem: Discovering the Magic of Pantomime at Imagine Theatre](/behind-the-scenes/behind-the-scenes-with-tem-discovering-the-magic-of-pantomime-at-imagine-theatre)
-
-December 16, 2026
-
-[Read more →](/behind-the-scenes/behind-the-scenes-with-tem-discovering-the-magic-of-pantomime-at-imagine-theatre)
-
-December 16, 2026
-
 [**See all blogs >**](/behind-the-scenes)
 
 ## Press Office
@@ -1633,7 +1601,7 @@ _Fetch failed: 404 Client Error: Not Found for url: https://www.imaginetheatre.c
 
 # Generation metadata
 
-- Generated: 2026-12-28T11:27:47+00:00
+- Generated: 2026-12-29T10:56:26+00:00
 - Source map: https://connorjames12.github.io/imaginetheatre/llms.txt
 - Pages requested: 20
 - Successful fetches: 10
